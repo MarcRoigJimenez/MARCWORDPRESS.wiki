@@ -8,6 +8,6 @@ Hola
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/12.%20en%20mi%20caso%20lo%20relleno%20as%C3%AD.png)
 
-https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/13.%20le%20damos%20a%20instalar.png
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/13.%20le%20damos%20a%20instalar.png)
 
-https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/14.%20en%20mi%20caso%20lo%20relleno%20as%C3%AD.png
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/14.%20en%20mi%20caso%20lo%20relleno%20as%C3%AD.png)
