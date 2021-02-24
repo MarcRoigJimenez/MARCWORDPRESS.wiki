@@ -11,3 +11,25 @@ Hola
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/13.%20le%20damos%20a%20instalar.png)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/14.%20en%20mi%20caso%20lo%20relleno%20as%C3%AD.png)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/15.%20clicamos%20en%20entrar.png)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/16.%20nos%20loggeamos%20con%20los%20datos%20de%20antes.png)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/17.%20descargar%20wordpress.png)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/2.%20Ruta%20instalaci%C3%B3n.PNG)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/3.%20Selecci%C3%B3n%20idioma.PNG)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/4.%20Aplicaciones%20Externas.PNG)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/5.%20Instalando....PNG)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/6.%20iniciar%20apache%20y%20sql.PNG)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/7.%20Crear%20base%20de%20datos.PNG)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/8.%20comprimir%20y%20descomprimir%20y%20cambiar%20nombre.PNG)
+
+![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/9.%20ponemos%20el%20archivo%20descomprimido%20en%20esa%20ruta.PNG)
