@@ -30,7 +30,7 @@
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/Captura%201.PNG)
 
-![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/README.md)
+![](![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/base%20datos.png))
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/captura1-phpmyadmin.PNG)
 
