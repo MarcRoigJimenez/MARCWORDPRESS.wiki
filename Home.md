@@ -66,5 +66,3 @@
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/roles.jpg)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/xampp.PNG)
-
-![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/%C3%B1khoi.png)
