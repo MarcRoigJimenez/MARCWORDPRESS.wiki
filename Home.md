@@ -32,13 +32,9 @@
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/README.md)
 
-![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/back%20end.jpg)
-
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/base%20datos.png)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/captura1-phpmyadmin.PNG)
-
-![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/foto.png)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/front%20end.jpg)
 
