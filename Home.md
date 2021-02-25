@@ -6,7 +6,6 @@
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/13.%20le%20damos%20a%20instalar.png)
 
-
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/15.%20clicamos%20en%20entrar.png)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/16.%20nos%20loggeamos%20con%20los%20datos%20de%20antes.png)
@@ -30,16 +29,6 @@
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/9.%20ponemos%20el%20archivo%20descomprimido%20en%20esa%20ruta.PNG)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/Captura%201.PNG)
-
-![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/Captura.PNG)
-
-![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/Captura2-basedatos.PNG)
-
-![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/Captura2.PNG)
-
-![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/Captura3-loggeo.PNG)
-
-![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/Captura4-pagina.PNG)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/README.md)
 
