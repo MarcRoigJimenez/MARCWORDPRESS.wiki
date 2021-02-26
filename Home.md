@@ -6,7 +6,7 @@ Para empezar seleccionamos lo que queremos instalar, y le damos siguiente todo e
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/10.%20en%20el%20navegador%20buscamos%20lo%20siguiente.png?raw=true)
 
 
-aqui lo dejamos como sale enla foto
+Aqui lo dejamos como sale enla foto
 
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/12.%20en%20mi%20caso%20lo%20relleno%20as%C3%AD.png)
