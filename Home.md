@@ -19,7 +19,11 @@ Aqui lo dejamos como sale enla foto
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/2.%20Ruta%20instalaci%C3%B3n.PNG)
 
+Aqui elejimos la ruta
+
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/3.%20Selecci%C3%B3n%20idioma.PNG)
+
+
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/4.%20Aplicaciones%20Externas.PNG)
 
