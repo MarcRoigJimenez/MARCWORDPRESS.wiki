@@ -23,7 +23,7 @@ Aqui elejimos la ruta
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/3.%20Selecci%C3%B3n%20idioma.PNG)
 
-Aqui el idioma
+Aqui elejimos el idioma
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/4.%20Aplicaciones%20Externas.PNG)
 
