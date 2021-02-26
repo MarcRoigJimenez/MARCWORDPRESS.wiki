@@ -49,9 +49,9 @@ hasta llegar a la carpeta Xampp
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/front%20end.jpg)
 
-Entramos a dashboard
-
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/htdocs.PNG)
+
+Entramos a dashboard
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/m8wordpress.png)
 
