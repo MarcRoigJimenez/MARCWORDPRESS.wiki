@@ -23,13 +23,15 @@ Aqui elejimos la ruta
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/3.%20Selecci%C3%B3n%20idioma.PNG)
 
-
+Aqui el idioma
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/4.%20Aplicaciones%20Externas.PNG)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/5.%20Instalando....PNG)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/6.%20iniciar%20apache%20y%20sql.PNG)
+
+Aquí activamos los dos primeros servicios
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/7.%20Crear%20base%20de%20datos.PNG)
 
