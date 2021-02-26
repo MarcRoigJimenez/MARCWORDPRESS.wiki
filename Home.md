@@ -35,13 +35,21 @@ Aquí activamos los dos primeros servicios
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/7.%20Crear%20base%20de%20datos.PNG)
 
+Creamos la base de datos en PhpMyAdmin
+
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/8.%20comprimir%20y%20descomprimir%20y%20cambiar%20nombre.PNG)
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/9.%20ponemos%20el%20archivo%20descomprimido%20en%20esa%20ruta.PNG)
 
+En el disco C buscamos la riuta indicada en lka foyto
+
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/Captura%201.PNG)
 
+hasta llegar a la carpeta Xampp
+
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/front%20end.jpg)
+
+Entramos a dashboard
 
 ![](https://github.com/MarcRoigJimenez/MARCWORDPRESS/blob/main/htdocs.PNG)
 
